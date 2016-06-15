@@ -1,9 +1,4 @@
-# Commands
-
-[/ft](### /ft)  
-[/create_location](### /create_location)  
-[/specify_ft_point](### /specify_ft_point)  
-
+# Commands  
 
 ## For players
 ### /ft
